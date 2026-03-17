@@ -16,7 +16,8 @@ Explain the game:
 Ask:
 1. How many players? (must be 12-22)
 2. List all player names (first and last)
-3. What's the detective's character name? (This is the host's in-game name. Default suggestion: Patrick "The Mick" Rattigan)
+3. What's the host's real name? (needed for the detective character)
+4. What's the detective's character name? (This is the host's in-game persona. Suggest a 1950s noir-style name using the host's last name - e.g., if the host is "Jane Smith", suggest something like Detective Jimmy "The Mick" Smith)
 
 ## Phase 3: Cast the Conspiracy
 Explain that 3 players will secretly be the murderer and accomplices. They need:
@@ -66,7 +67,7 @@ Ask if they want to proceed to generation or set up photos first.
 Write `config/game_config.json` with this structure:
 ```json
 {
-  "detective_name": "Patrick 'The Mick' Rattigan",
+  "detective_name": "Jimmy 'The Mick' Smith",
   "detective_photo": "Detective.png",
   "domain": "localhost",
   "assignments": [

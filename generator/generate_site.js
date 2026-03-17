@@ -14,7 +14,7 @@ const PHOTOS_DIR = resolve(PROJECT_DIR, 'photos');
 function buildStoryText(detectivePhotoBase64, config) {
   const detectiveName = config.detective_name || 'The Detective';
   // Split detective name into parts for the signoff
-  // e.g. "Patrick 'The Mick' Rattigan" -> "- Detective Patrick\n'The Mick' Rattigan"
+  // e.g. "Jimmy 'The Mick' Smith" -> "- Detective Jimmy\n'The Mick' Smith"
   const nameParts = detectiveName.split(' ');
   let signoffLine;
   if (nameParts.length <= 2) {
