@@ -21,7 +21,7 @@ The Boss's death removes that threat. But it also puts you in an awkward positio
 
 - **The feds are investigating.** FBI agents have been interviewing dock workers. You don't know exactly what they're looking for, but it's making everyone nervous.
 - **You can confirm Carlo's alibi.** You work alongside Carlo on waterfront operations and know who comes and goes at the piers. Carlo was indeed at Pier 12 that night. Vouch for him if asked.
-- **An FBI contact mentioned a "leadership change."** One of the federal agents sniffing around the docks let something slip: they'd intercepted a phone call about a "leadership change" in the Mangano family, roughly two weeks before the Boss died. The agent was fishing for your reaction, but you played dumb. The call wasn't from anyone at the union. This means someone inside the family was talking about taking over before the Boss was even dead. Sharing this makes you useful to investigators — but admitting a back channel to the feds in a room full of mobsters is dangerous.
+- **An FBI contact mentioned a "leadership change."** One of the federal agents sniffing around the docks let something slip: they'd intercepted a phone call about a "leadership change" in the Mangano family, roughly two weeks before the Boss died. The agent was fishing for your reaction, but you played dumb. The call wasn't from anyone at the union. This means someone inside the family was talking about taking over before the Boss was even dead. Sharing this makes you useful to investigators  -  but admitting a back channel to the feds in a room full of mobsters is dangerous.
 
 ## Your Secret
 

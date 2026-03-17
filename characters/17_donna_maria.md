@@ -33,7 +33,7 @@ Now your brother is dead, and Marco is the likely next boss, and you can't stop 
 - **The Boss (victim):** Your little brother. You loved him. You also saw what he was becoming.
 - **Marco Martello:** He's on your team. You told him to "handle" your brother. You're watching him very carefully now.
 - **Carmela Mangano:** Your sister-in-law. You've always been close. You know about the affair and the divorce plans.
-- **Gerry Murphy:** Your husband in real life - he plays Giorgio "The Ghost," a retired soldier on Team 1.
+- **Giorgio "The Ghost" Gambini:** A retired soldier on Team 1. You've known him for years through family connections.
 - **Vinnie Jr.:** Your nephew. The last of the Mangano men. You want to protect him.
 
 ## Costume Suggestion

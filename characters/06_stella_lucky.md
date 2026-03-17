@@ -20,11 +20,11 @@ With the Boss dead, that $50,000 debt is in limbo. There's no paper trail - thes
 ## What You Know
 
 - **You know about Maxie's ledger.** You've placed bets through Maxie "The Mouth" before. You know she keeps meticulous records of everyone's debts and payoffs. Her ledger contains interesting information about various people's financial situations.
-- **Carmela was asking about money.** You ran into Carmela at a neighborhood bakery last week. She asked you — casually, but not casually enough — whether gambling debts die with the debtor. You told her it depends on who's collecting. She changed the subject fast. At the time it seemed like idle gossip. Now it sounds like she was mapping out what happens to the Boss's financial arrangements if he died.
+- **Carmela was asking about money.** You ran into Carmela at a neighborhood bakery last week. She asked you  -  casually, but not casually enough  -  whether gambling debts die with the debtor. You told her it depends on who's collecting. She changed the subject fast. At the time it seemed like idle gossip. Now it sounds like she was mapping out what happens to the Boss's financial arrangements if he died.
 
 ## Your Secret
 
-**You owe $50,000 to the dead man.** The Boss's death wipes a massive debt for you — a handshake deal with no paper trail. If the new leadership doesn't know about it, the debt just disappears.
+**You owe $50,000 to the dead man.** The Boss's death wipes a massive debt for you  -  a handshake deal with no paper trail. If the new leadership doesn't know about it, the debt just disappears.
 
 **Important: During the Team Meeting phase at the start of the game, you will share your alibi, your "What You Know" information, AND your secret with your teammates.** Your team needs this information to investigate. Secrets stay within the team unless revealed through interrogation tokens or cross-examination.
 

@@ -25,7 +25,7 @@ The truth is embarrassing but not criminal: you were meeting a lover. A painter 
 
 ## Your Secret
 
-**You were visiting a lover** — a painter named Lorenzo who lives three blocks from The Velvet Curtain. You were with him from 5 PM until around 8:45, then rushed to the Waldorf gala. The affair is humiliating, but it proves you weren't at the murder scene. The bigger problem: you're a De Luca family member, and your husband's family stands to gain from Mangano chaos. If anyone connects your presence in the neighborhood with the De Lucas' political interests, an embarrassing affair becomes something much worse.
+**You were visiting a lover**  -  a painter named Lorenzo who lives three blocks from The Velvet Curtain. You were with him from 5 PM until around 8:45, then rushed to the Waldorf gala. The affair is humiliating, but it proves you weren't at the murder scene. The bigger problem: you're a De Luca family member, and your husband's family stands to gain from Mangano chaos. If anyone connects your presence in the neighborhood with the De Lucas' political interests, an embarrassing affair becomes something much worse.
 
 **Important: During the Team Meeting phase at the start of the game, you will share your alibi, your "What You Know" information, AND your secret with your teammates.** Your team needs this information to investigate. Secrets stay within the team unless revealed through interrogation tokens or cross-examination.
 

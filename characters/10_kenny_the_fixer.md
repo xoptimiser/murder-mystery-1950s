@@ -17,7 +17,7 @@ You don't know who called you. The voice was muffled. You don't know who killed 
 
 ## Your Alibi
 
-"I got a call around 8 — client business, I don't discuss the details. Went out, handled it, got home by 10. That's all I have to say about that."
+"I got a call around 8  -  client business, I don't discuss the details. Went out, handled it, got home by 10. That's all I have to say about that."
 
 *This alibi is evasive but true. Your team will know the "client business" was the crime scene. Anyone who presses you on what "handled it" means will get more suspicious, not less.*
 

@@ -24,7 +24,7 @@ The night Vincent died, you were at St. Anthony's Church. You went to pray - for
 
 ## Your Secret
 
-**You were meeting a divorce lawyer** — gathering evidence of the affair, planning to leave Vincent. But your lawyer told you something that's been eating at you: if Vincent died while you were still married, you'd inherit everything — the house, the businesses, all of it. If the divorce went through first, you'd walk away with a fraction. Three days before the murder, you seriously considered calling off the divorce and just waiting.
+**You were meeting a divorce lawyer**  -  gathering evidence of the affair, planning to leave Vincent. But your lawyer told you something that's been eating at you: if Vincent died while you were still married, you'd inherit everything  -  the house, the businesses, all of it. If the divorce went through first, you'd walk away with a fraction. Three days before the murder, you seriously considered calling off the divorce and just waiting.
 
 **Important: During the Team Meeting phase at the start of the game, you will share your alibi, your "What You Know" information, AND your secret with your teammates.** Your team needs this information to investigate. Secrets stay within the team unless revealed through interrogation tokens or cross-examination.
 

@@ -20,7 +20,7 @@ Now the Boss is dead, and the succession plan died with him. Unless Enzo (the co
 ## What You Know
 
 - **You were named successor.** The Boss told you personally two weeks ago. Enzo drafted the paperwork.
-- **Enzo has been unusually political.** For a consigliere who's supposed to be neutral, Enzo has been having a lot of private meetings lately — not just with family members, but with capos from allied families. You thought the consigliere was supposed to advise, not build coalitions. If he knew about the succession plan before anyone else, he had a head start on positioning himself.
+- **Enzo has been unusually political.** For a consigliere who's supposed to be neutral, Enzo has been having a lot of private meetings lately  -  not just with family members, but with capos from allied families. You thought the consigliere was supposed to advise, not build coalitions. If he knew about the succession plan before anyone else, he had a head start on positioning himself.
 - **Carmela asked you about inheritance.** A few days before the Boss died, Carmela pulled you aside at a family dinner and asked whether you knew how the Boss's "business interests" would be handled if something happened to him. At the time you thought she was worried about the marriage. Now you're not sure.
 - **The note about the docks.** If a crumpled note reading "I know what you did at the docks" is found, you'll recognize the Boss's handwriting. He wrote it about a shipment you authorized without permission three weeks ago. You smoothed things over. The note is about that incident, not the murder.
 

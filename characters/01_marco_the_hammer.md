@@ -36,7 +36,7 @@ Three days before the murder, you met with Dominic DiMaggio at The Black Rose to
 - **Carlo "The Cat" Caruso:** The man the Boss chose over you. You don't hate Carlo personally - he's just a pawn in this. But his existence is proof the Boss didn't respect you.
 - **Nina Rossetti:** Your co-conspirator. You approached her because she had access and motive. Don't be too familiar with her at the party.
 - **Tommy Torino:** Your other co-conspirator. He had his own reasons. Keep your distance.
-- **Donna Maria:** The Boss's sister. She told you to "handle things" with her brother. She meant talk to him — and as far as she knows, that's what happened.
+- **Donna Maria:** The Boss's sister. She told you to "handle things" with her brother. She meant talk to him  -  and as far as she knows, that's what happened.
 - **Sylvana Moretti:** You met with her weeks ago about territory arrangements for after the transition.
 
 ## Costume Suggestion

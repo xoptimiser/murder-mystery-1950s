@@ -25,7 +25,7 @@ Two weeks ago, the Boss called you to his office and told you something in stric
 
 ## Your Secret
 
-**You've been quietly sounding out capos from allied families** about supporting you as an "interim stabilizing leader" if anything happened to the Boss. These conversations started two weeks ago — before the Boss was killed. You told yourself it was prudent planning given the Boss's heart condition. But the timing looks terrible: you were positioning yourself for power before the murder happened, which makes it look like you knew it was coming.
+**You've been quietly sounding out capos from allied families** about supporting you as an "interim stabilizing leader" if anything happened to the Boss. These conversations started two weeks ago  -  before the Boss was killed. You told yourself it was prudent planning given the Boss's heart condition. But the timing looks terrible: you were positioning yourself for power before the murder happened, which makes it look like you knew it was coming.
 
 **Important: During the Team Meeting phase at the start of the game, you will share your alibi, your "What You Know" information, AND your secret with your teammates.** Your team needs this information to investigate. Secrets stay within the team unless revealed through interrogation tokens or cross-examination.
 
@@ -36,7 +36,7 @@ Two weeks ago, the Boss called you to his office and told you something in stric
 - **Marco Martello:** The Underboss. You know the Boss was planning to pass him over. You feel for Marco, but business is business.
 - **Nina Rossetti:** The secretary. She's on your team. She handles the books while you handle the law. You've worked side by side for years - she's meticulous and careful.
 - **Sofia Santini:** She's on your team. You know about the affair. Everyone does. You've always found it distasteful but not your business.
-- **Nadia Greco:** The family doctor. She's on your team. If anyone knows how the Boss died, it's her — she examined the body.
+- **Nadia Greco:** The family doctor. She's on your team. If anyone knows how the Boss died, it's her  -  she examined the body.
 
 ## Costume Suggestion
 
