@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crime Report Worksheet</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* ===== SCREEN STYLES (noir dark theme) ===== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #1a1208;
+      color: #e8d5a3;
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      line-height: 1.4;
+      padding: 20px;
+    }
+
+    .page {
+      background: #2a1f0e;
+      border: 2px solid #8b6914;
+      max-width: 210mm;
+      margin: 0 auto 40px auto;
+      padding: 10mm 12mm;
+      position: relative;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.7), inset 0 0 80px rgba(0,0,0,0.3);
+    }
+
+    /* ===== TYPOGRAPHY ===== */
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #c4971a;
+      border-bottom: 1px solid #5c4a1a;
+      padding-bottom: 3px;
+      margin-bottom: 6px;
+    }
+
+    /* ===== HEADER ===== */
+    .doc-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-bottom: 2px solid #8b6914;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+      gap: 20px;
+    }
+
+    .header-left {
+      flex: 0 0 auto;
+    }
+
+    .header-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 14px;
+      font-weight: 900;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #c4971a;
+      line-height: 1.1;
+    }
+
+    .header-subtitle {
+      font-size: 9px;
+      color: #9a8050;
+      letter-spacing: 1px;
+      margin-top: 2px;
+    }
+
+    .header-right {
+      flex: 1;
+      max-width: 260px;
+    }
+
+    .meta-line {
+      font-size: 8px;
+      letter-spacing: 1.5px;
+      color: #a07820;
+      text-transform: uppercase;
+      margin-bottom: 1px;
+    }
+
+    .fill-line {
+      border-bottom: 1px solid #8b6914;
+      display: block;
+      width: 100%;
+      height: 16px;
+      margin-bottom: 4px;
+    }
+
+    /* ===== SECTION CONTAINERS ===== */
+    .section {
+      margin-bottom: 10px;
+    }
+
+    /* ===== ALIBIS TABLE ===== */
+    .alibis-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11px;
+    }
+
+    .alibis-table th {
+      font-family: 'Playfair Display', serif;
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #a07820;
+      border-bottom: 2px solid #8b6914;
+      padding: 3px 5px;
+      text-align: left;
+      background: rgba(0,0,0,0.2);
+    }
+
+    .team-header-row td {
+      background: rgba(139, 105, 20, 0.2);
+      border-top: 1px solid #8b6914;
+      border-bottom: 1px solid #5c4a1a;
+      padding: 3px 5px;
+      font-family: 'Playfair Display', serif;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #c4971a;
+    }
+
+    .alibis-table td {
+      padding: 1px 5px;
+      vertical-align: top;
+      border-bottom: 1px solid #3a2e10;
+    }
+
+    .alibis-table td.char-name {
+      font-weight: 600;
+      color: #e8d5a3;
+      white-space: nowrap;
+      width: 28%;
+    }
+
+    .alibis-table td.player-name {
+      color: #9a8050;
+      font-style: italic;
+      white-space: nowrap;
+      width: 14%;
+    }
+
+    .alibis-table td.alibi-notes {
+      width: 58%;
+      padding-bottom: 0;
+    }
+
+    .note-lines {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .note-line {
+      border-bottom: 1px solid #3a2e10;
+      height: 22px;
+      display: block;
+    }
+
+    /* ===== EVIDENCE LIST ===== */
+    .evidence-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .evidence-list li {
+      display: flex;
+      align-items: flex-end;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+
+    .evidence-num {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      color: #a07820;
+      font-size: 12px;
+      flex: 0 0 18px;
+      text-align: right;
+    }
+
+    .evidence-line {
+      flex: 1;
+      border-bottom: 1px solid #8b6914;
+      height: 22px;
+    }
+
+    /* ===== PAGE 2 SECTIONS ===== */
+    .intel-area {
+      border: 1px solid #5c4a1a;
+      padding: 6px;
+      background: rgba(0,0,0,0.15);
+    }
+
+    .lined-area {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .intel-line {
+      border-bottom: 1px solid #3a2e10;
+      height: 26px;
+    }
+
+    /* ===== TIMELINE TABLE ===== */
+    .timeline-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11px;
+    }
+
+    .timeline-table th {
+      font-family: 'Playfair Display', serif;
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #a07820;
+      border-bottom: 2px solid #8b6914;
+      padding: 3px 5px;
+      text-align: left;
+      background: rgba(0,0,0,0.2);
+    }
+
+    .timeline-table td {
+      padding: 1px 5px;
+      vertical-align: top;
+      border-bottom: 1px solid #3a2e10;
+    }
+
+    .timeline-table td.time-slot {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 11px;
+      color: #c4971a;
+      white-space: nowrap;
+      width: 64px;
+      letter-spacing: 1px;
+    }
+
+    .timeline-table td.time-slot-critical {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 11px;
+      color: #c4971a;
+      white-space: nowrap;
+      width: 64px;
+      letter-spacing: 1px;
+      border-left: 2px solid #8b1a1a;
+    }
+
+    .timeline-table td.event-notes {
+      height: 34px;
+    }
+
+    .timeline-table td.event-notes-critical {
+      height: 34px;
+      border-left: none;
+    }
+
+    /* ===== FINAL ACCUSATION ===== */
+    .accusation-box {
+      border: 2px solid #8b1a1a;
+      padding: 8px 12px;
+      background: rgba(139, 26, 26, 0.08);
+    }
+
+    .accusation-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #c4971a;
+      display: inline;
+      margin-right: 8px;
+    }
+
+    .accusation-header {
+      border-bottom: 1px solid #8b6914;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+    }
+
+    .accusation-names {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+
+    .accusation-field {
+      margin-bottom: 0;
+    }
+
+    .accusation-label {
+      font-size: 8px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #a07820;
+      margin-bottom: 1px;
+    }
+
+    .accusation-line {
+      border-bottom: 1px solid #8b6914;
+      height: 20px;
+      display: block;
+    }
+
+    /* ===== PRINT STYLES ===== */
+    @media print {
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      body {
+        background: white;
+        color: black;
+        padding: 0;
+        font-size: 8.5px;
+        line-height: 1.3;
+      }
+
+      .page {
+        background: white;
+        border: none;
+        box-shadow: none;
+        max-width: 100%;
+        margin: 0;
+        padding: 8mm 10mm;
+        page-break-after: always;
+      }
+
+      .page:last-child {
+        page-break-after: avoid;
+      }
+
+      /* Typography */
+      h2 {
+        color: black;
+        border-bottom: 1px solid black;
+        font-size: 10px;
+        letter-spacing: 2px;
+        padding-bottom: 2px;
+        margin-bottom: 4px;
+      }
+
+      /* Header */
+      .doc-header {
+        border-bottom: 1px solid black;
+        padding-bottom: 6px;
+        margin-bottom: 8px;
+      }
+
+      .header-title { color: black; font-size: 14px; }
+      .header-subtitle { color: #444; }
+      .meta-line { color: black; font-size: 7px; }
+      .fill-line { border-bottom-color: black; height: 14px; }
+
+      /* Sections */
+      .section { margin-bottom: 6px; }
+
+      /* Alibis table */
+      .alibis-table { font-size: 9.5px; }
+
+      .alibis-table th {
+        color: black;
+        border-bottom: 1px solid black;
+        border-top: 1px solid black;
+        background: none;
+        padding: 2px 4px;
+        font-size: 8px;
+      }
+
+      .team-header-row td {
+        background: none;
+        border-top: 1px solid black;
+        border-bottom: 1px solid black;
+        color: black;
+        padding: 2px 4px;
+        font-size: 8px;
+      }
+
+      .alibis-table td {
+        border-bottom-color: #999;
+        padding: 1px 4px;
+      }
+
+      .alibis-table td.char-name { color: black; font-size: 9.5px; }
+      .alibis-table td.player-name { color: #555; font-size: 8px; }
+
+      .note-line {
+        border-bottom-color: #999;
+        height: 20px;
+      }
+
+      /* Evidence */
+      .evidence-list li { margin-bottom: 3px; gap: 4px; }
+      .evidence-num { color: black; font-size: 10px; }
+      .evidence-line { border-bottom-color: black; height: 20px; }
+
+      /* Intel */
+      .intel-area {
+        border-color: black;
+        background: white;
+        padding: 4px;
+      }
+
+      .intel-line {
+        border-bottom-color: #999;
+        height: 24px;
+      }
+
+      /* Timeline */
+      .timeline-table { font-size: 9.5px; }
+
+      .timeline-table th {
+        color: black;
+        border-bottom: 1px solid black;
+        border-top: 1px solid black;
+        background: none;
+        padding: 2px 4px;
+        font-size: 8px;
+      }
+
+      .timeline-table td { border-bottom-color: #999; padding: 1px 4px; }
+
+      .timeline-table td.time-slot,
+      .timeline-table td.time-slot-critical {
+        color: black;
+        font-size: 10px;
+      }
+
+      .timeline-table td.time-slot-critical { border-left: 1px solid black; }
+
+      .timeline-table td.event-notes,
+      .timeline-table td.event-notes-critical { height: 30px; }
+
+      /* Accusation */
+      .accusation-box {
+        border: 1px solid black;
+        background: white;
+        padding: 6px 8px;
+      }
+
+      .accusation-header {
+        border-bottom-color: black;
+        padding-bottom: 4px;
+        margin-bottom: 6px;
+      }
+
+      .accusation-title { color: black; font-size: 10px; }
+      .accusation-names { gap: 8px; margin-bottom: 4px; }
+      .accusation-label { color: black; font-size: 8px; }
+      .accusation-line { border-bottom-color: black; height: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== PAGE 1: SUSPECT ALIBIS ===== -->
+  <div class="page">
+
+    <div class="doc-header">
+      <div class="header-left">
+        <div class="header-title">The Disappearance of Boss Mangano</div>
+        <div class="header-subtitle">March 14, 1951 - N.Y.P.D. Organized Crime Division</div>
+      </div>
+      <div class="header-right">
+        <div class="meta-line">Investigating Team</div>
+        <span class="fill-line"></span>
+      </div>
+    </div>
+
+    <!-- ALIBIS -->
+    <div class="section">
+      <h2>Suspect Alibis &amp; Notes</h2>
+      <table class="alibis-table">
+        <thead>
+          <tr>
+            <th style="width: 28%;">Character</th>
+            <th style="width: 14%;">Player</th>
+            <th style="width: 58%;">Alibi / Secret / Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- TEAM 1: WATERFRONT CREW -->
+          <tr class="team-header-row">
+            <td colspan="3">Team 1: The Waterfront Crew</td>
+          </tr>
+          <tr>
+            <td class="char-name">Carmela Mangano</td>
+            <td class="player-name">Christine</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Carlo "The Cat" Caruso</td>
+            <td class="player-name">Karan</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Stella "Lucky" Napoli</td>
+            <td class="player-name">Steph</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Giorgio "The Ghost" Gambini</td>
+            <td class="player-name">Gerry</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Tommy "Two-Tone" Torino</td>
+            <td class="player-name">Tony</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Contessa Valentina Visconti</td>
+            <td class="player-name">Heather</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Dominic "The Don" DiMaggio</td>
+            <td class="player-name">David</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Serafina DiMaggio</td>
+            <td class="player-name">Serena</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+
+          <!-- TEAM 2: VELVET CURTAIN -->
+          <tr class="team-header-row">
+            <td colspan="3">Team 2: The Velvet Curtain</td>
+          </tr>
+          <tr>
+            <td class="char-name">Sofia "The Siren" Santini</td>
+            <td class="player-name">Sarah S.</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Enzo "The Eye" Esposito</td>
+            <td class="player-name">Isaiah</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Elena "The Duchess" De Luca</td>
+            <td class="player-name">Emily</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Nina Rossetti</td>
+            <td class="player-name">Namrita</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Nadia "The Needle" Greco</td>
+            <td class="player-name">Nisha</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Vinnie Jr. Mangano</td>
+            <td class="player-name">Justin</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Frankie "The Fish" Ferraro</td>
+            <td class="player-name">Jeff C.</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+
+          <!-- TEAM 3: INNER CIRCLE -->
+          <tr class="team-header-row">
+            <td colspan="3">Team 3: The Inner Circle</td>
+          </tr>
+          <tr>
+            <td class="char-name">Kenny "The Fixer" Falcone</td>
+            <td class="player-name">Ken</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Father Giuseppe Palazzo</td>
+            <td class="player-name">Jeff P.</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Sylvana "The Scorpion" Moretti</td>
+            <td class="player-name">Sylvia</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Donna Maria Calabrese</td>
+            <td class="player-name">Sonya</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Marco "The Hammer" Martello</td>
+            <td class="player-name">Matt</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Rosalia "Rosie" Romano</td>
+            <td class="player-name">Sarah C.</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+          <tr>
+            <td class="char-name">Nico "The Count" Castellano</td>
+            <td class="player-name">Eric</td>
+            <td class="alibi-notes"><div class="note-lines"><span class="note-line"></span><span class="note-line"></span></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+
+  <!-- ===== PAGE 2: INVESTIGATION & ACCUSATION ===== -->
+  <div class="page">
+
+    <!-- CRIME SCENE EVIDENCE -->
+    <div class="section">
+      <h2>Crime Scene Evidence</h2>
+      <ul class="evidence-list">
+        <li><span class="evidence-num">1.</span><span class="evidence-line"></span></li>
+        <li><span class="evidence-num">2.</span><span class="evidence-line"></span></li>
+        <li><span class="evidence-num">3.</span><span class="evidence-line"></span></li>
+        <li><span class="evidence-num">4.</span><span class="evidence-line"></span></li>
+        <li><span class="evidence-num">5.</span><span class="evidence-line"></span></li>
+        <li><span class="evidence-num">6.</span><span class="evidence-line"></span></li>
+        <li><span class="evidence-num">7.</span><span class="evidence-line"></span></li>
+        <li><span class="evidence-num">8.</span><span class="evidence-line"></span></li>
+        <li><span class="evidence-num">9.</span><span class="evidence-line"></span></li>
+        <li><span class="evidence-num">10.</span><span class="evidence-line"></span></li>
+      </ul>
+    </div>
+
+    <!-- CROSS-TEAM INTEL -->
+    <div class="section">
+      <h2>Cross-Team Intelligence</h2>
+      <div class="intel-area">
+        <div class="lined-area">
+          <div class="intel-line"></div>
+          <div class="intel-line"></div>
+          <div class="intel-line"></div>
+          <div class="intel-line"></div>
+          <div class="intel-line"></div>
+          <div class="intel-line"></div>
+          <div class="intel-line"></div>
+          <div class="intel-line"></div>
+          <div class="intel-line"></div>
+          <div class="intel-line"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TIMELINE -->
+    <div class="section">
+      <h2>Timeline - March 13, 1951</h2>
+      <table class="timeline-table">
+        <thead>
+          <tr>
+            <th style="width: 64px;">Time</th>
+            <th>Who / What / Where</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="time-slot">3 PM</td>
+            <td class="event-notes"></td>
+          </tr>
+          <tr>
+            <td class="time-slot">4 PM</td>
+            <td class="event-notes"></td>
+          </tr>
+          <tr>
+            <td class="time-slot">5 PM</td>
+            <td class="event-notes"></td>
+          </tr>
+          <tr>
+            <td class="time-slot">5:30 PM</td>
+            <td class="event-notes"></td>
+          </tr>
+          <tr>
+            <td class="time-slot">5:45 PM</td>
+            <td class="event-notes"></td>
+          </tr>
+          <tr>
+            <td class="time-slot">6 PM</td>
+            <td class="event-notes"></td>
+          </tr>
+          <tr>
+            <td class="time-slot">7 PM</td>
+            <td class="event-notes"></td>
+          </tr>
+          <tr>
+            <td class="time-slot">8 PM</td>
+            <td class="event-notes"></td>
+          </tr>
+          <tr>
+            <td class="time-slot">9 PM</td>
+            <td class="event-notes"></td>
+          </tr>
+          <tr>
+            <td class="time-slot">10 PM+</td>
+            <td class="event-notes"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- FINAL ACCUSATION -->
+    <div class="section" style="margin-bottom: 0;">
+      <div class="accusation-box">
+        <div class="accusation-header">
+          <span class="accusation-title">Final Accusation</span>
+        </div>
+
+        <div class="accusation-names">
+          <div class="accusation-field">
+            <div class="accusation-label">The Murderer</div>
+            <span class="accusation-line"></span>
+          </div>
+          <div class="accusation-field">
+            <div class="accusation-label">Accomplice #1</div>
+            <span class="accusation-line"></span>
+          </div>
+          <div class="accusation-field">
+            <div class="accusation-label">Accomplice #2</div>
+            <span class="accusation-line"></span>
+          </div>
+        </div>
+
+        <div class="accusation-field" style="margin-bottom: 4px;">
+          <div class="accusation-label">Method (how?)</div>
+          <span class="accusation-line"></span>
+        </div>
+        <div class="accusation-field">
+          <div class="accusation-label">Motive (why?)</div>
+          <span class="accusation-line"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

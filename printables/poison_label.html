@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>POISON Label - Print Prop</title>
+<style>
+  @page { margin: 0; }
+  body {
+    font-family: 'Courier New', monospace;
+    background: #fff;
+    margin: 0;
+    padding: 20px;
+    color: #1a1a1a;
+  }
+  .print-instructions {
+    background: #f5f5f5;
+    border: 1px solid #ccc;
+    padding: 12px 16px;
+    margin-bottom: 24px;
+    font-family: sans-serif;
+    font-size: 13px;
+    color: #555;
+  }
+  @media print {
+    .print-instructions { display: none; }
+  }
+
+  .label-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+  }
+
+  .poison-label {
+    width: 3in;
+    height: 2in;
+    border: 3px solid #c00;
+    padding: 12px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+  }
+  .skull {
+    font-size: 48px;
+    line-height: 1;
+  }
+  .poison-text {
+    font-size: 28px;
+    font-weight: bold;
+    color: #c00;
+    letter-spacing: 6px;
+  }
+  .danger-text {
+    font-size: 11px;
+    color: #c00;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .compound {
+    font-size: 10px;
+    color: #666;
+    margin-top: 2px;
+  }
+
+  /* Smaller version that fits behind the amaretto label */
+  .poison-label-small {
+    width: 2in;
+    height: 1.2in;
+    border: 2px solid #c00;
+    padding: 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+  }
+  .poison-label-small .skull { font-size: 28px; }
+  .poison-label-small .poison-text { font-size: 18px; letter-spacing: 4px; }
+  .poison-label-small .danger-text { font-size: 9px; }
+</style>
+</head>
+<body>
+  <div class="print-instructions">
+    <strong>POISON LABEL</strong> - Stick this to the bottle FIRST, then cover it with the Amaretto label.
+    The Amaretto label should be slightly loose at one corner so players can peel it back to discover this underneath.
+    <br>Print the size that best fits your bottle (large or small version included).
+  </div>
+
+  <div class="label-container">
+    <!-- Large version -->
+    <div class="poison-label">
+      <div class="skull">&#9760;</div>
+      <div class="poison-text">POISON</div>
+      <div class="danger-text">Danger - Arsenic Compound</div>
+      <div class="compound">Do Not Ingest</div>
+    </div>
+
+    <!-- Small version (fits behind label more discreetly) -->
+    <div class="poison-label-small">
+      <div class="skull">&#9760;</div>
+      <div class="poison-text">POISON</div>
+      <div class="danger-text">Arsenic</div>
+    </div>
+  </div>
+</body>
+</html>

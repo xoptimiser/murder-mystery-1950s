@@ -1,0 +1,23 @@
+# Generated output
+site/
+game_breakdown.html
+printable_packets.html
+printables/name_badges.html
+
+# Config with player data
+config/game_config.json
+
+# Player photos
+photos/
+
+# Dependencies
+generator/node_modules/
+generator/.thumbs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

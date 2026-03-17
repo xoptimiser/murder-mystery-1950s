@@ -1,0 +1,254 @@
+{
+  "characters": [
+    {
+      "id": "marco_the_hammer",
+      "file": "01_marco_the_hammer.md",
+      "name": "Marco \"The Hammer\" Martello",
+      "role": "Underboss of the Mangano Crime Family",
+      "team": "The Inner Circle (Team 3)",
+      "critical": true,
+      "conspirator": true,
+      "conspirator_role": "murderer",
+      "npc_priority": null
+    },
+    {
+      "id": "nina_rossetti",
+      "file": "02_nina_rossetti.md",
+      "name": "Nina Rossetti",
+      "role": "Personal Secretary and Bookkeeper to Boss Mangano",
+      "team": "The Velvet Curtain (Team 2)",
+      "critical": true,
+      "conspirator": true,
+      "conspirator_role": "accomplice",
+      "npc_priority": null
+    },
+    {
+      "id": "tommy_two_tone",
+      "file": "03_tommy_two_tone.md",
+      "name": "Tommy \"Two-Tone\" Torino",
+      "role": "Personal Driver to Boss Mangano",
+      "team": "The Waterfront Crew (Team 1)",
+      "critical": true,
+      "conspirator": true,
+      "conspirator_role": "accomplice",
+      "npc_priority": null
+    },
+    {
+      "id": "carmela_mangano",
+      "file": "04_carmela_mangano.md",
+      "name": "Carmela Mangano",
+      "role": "Wife of Boss Vincent Mangano",
+      "team": "The Waterfront Crew (Team 1)",
+      "critical": true,
+      "conspirator": false,
+      "npc_priority": null
+    },
+    {
+      "id": "sofia_the_siren",
+      "file": "05_sofia_the_siren.md",
+      "name": "Sofia \"The Siren\" Santini",
+      "role": "Star Singer at The Velvet Curtain",
+      "team": "The Velvet Curtain (Team 2)",
+      "critical": true,
+      "conspirator": false,
+      "npc_priority": null
+    },
+    {
+      "id": "stella_lucky",
+      "file": "06_stella_lucky.md",
+      "name": "Stella \"Lucky\" Napoli",
+      "role": "Owner of the Lucky Seven Gambling Parlor",
+      "team": "The Waterfront Crew (Team 1)",
+      "critical": true,
+      "conspirator": false,
+      "npc_priority": null
+    },
+    {
+      "id": "enzo_the_eye",
+      "file": "07_enzo_the_eye.md",
+      "name": "Enzo \"The Eye\" Esposito",
+      "role": "Consigliere to the Mangano Crime Family",
+      "team": "The Velvet Curtain (Team 2)",
+      "critical": true,
+      "conspirator": false,
+      "npc_priority": null
+    },
+    {
+      "id": "carlo_the_cat",
+      "file": "08_carlo_the_cat.md",
+      "name": "Carlo \"The Cat\" Caruso",
+      "role": "Capo - Waterfront Operations",
+      "team": "The Waterfront Crew (Team 1)",
+      "critical": true,
+      "conspirator": false,
+      "npc_priority": null
+    },
+    {
+      "id": "elena_the_duchess",
+      "file": "09_elena_the_duchess.md",
+      "name": "Elena \"The Duchess\" De Luca",
+      "role": "Wife of a Rival Family's Capo",
+      "team": "The Velvet Curtain (Team 2)",
+      "critical": true,
+      "conspirator": false,
+      "npc_priority": null
+    },
+    {
+      "id": "kenny_the_fixer",
+      "file": "10_kenny_the_fixer.md",
+      "name": "Kenny \"The Fixer\" Falcone",
+      "role": "The Family's Problem Solver",
+      "team": "The Inner Circle (Team 3)",
+      "critical": true,
+      "conspirator": false,
+      "npc_priority": null
+    },
+    {
+      "id": "nadia_the_needle",
+      "file": "11_nadia_the_needle.md",
+      "name": "Nadia \"The Needle\" Greco",
+      "role": "Family Doctor",
+      "team": "The Velvet Curtain (Team 2)",
+      "critical": true,
+      "conspirator": false,
+      "npc_priority": 11,
+      "npc_note": "Critical but least essential - cause of death available via crime scene clues + NPC transcript"
+    },
+    {
+      "id": "sylvana_the_scorpion",
+      "file": "12_sylvana_the_scorpion.md",
+      "name": "Sylvana \"The Scorpion\" Moretti",
+      "role": "Owner of The Black Rose Nightclub",
+      "team": "The Inner Circle (Team 3)",
+      "critical": true,
+      "conspirator": false,
+      "npc_priority": null
+    },
+    {
+      "id": "father_giuseppe",
+      "file": "13_father_giuseppe.md",
+      "name": "Father Giuseppe Palazzo",
+      "role": "Parish Priest at St. Anthony's Church",
+      "team": "The Inner Circle (Team 3)",
+      "critical": true,
+      "conspirator": false,
+      "npc_priority": null
+    },
+    {
+      "id": "vinnie_jr",
+      "file": "14_vinnie_jr.md",
+      "name": "Vincenzo \"Vinnie Jr.\" Mangano",
+      "role": "Nephew of Boss Mangano",
+      "team": "The Velvet Curtain (Team 2)",
+      "critical": false,
+      "conspirator": false,
+      "npc_priority": 9
+    },
+    {
+      "id": "rosie_romano",
+      "file": "15_rosie_romano.md",
+      "name": "Rosalia \"Rosie\" Romano",
+      "role": "Cocktail Waitress at The Velvet Curtain",
+      "team": "The Inner Circle (Team 3)",
+      "critical": false,
+      "conspirator": false,
+      "npc_priority": 5
+    },
+    {
+      "id": "frankie_the_fish",
+      "file": "16_frankie_the_fish.md",
+      "name": "Frankie \"The Fish\" Ferraro",
+      "role": "President of the Waterfront Workers' Union",
+      "team": "The Velvet Curtain (Team 2)",
+      "critical": false,
+      "conspirator": false,
+      "npc_priority": 8
+    },
+    {
+      "id": "donna_maria",
+      "file": "17_donna_maria.md",
+      "name": "Donna Maria Calabrese",
+      "role": "Sister of Boss Mangano",
+      "team": "The Inner Circle (Team 3)",
+      "critical": false,
+      "conspirator": false,
+      "npc_priority": 6
+    },
+    {
+      "id": "giorgio_the_ghost",
+      "file": "18_giorgio_the_ghost.md",
+      "name": "Giorgio \"The Ghost\" Gambini",
+      "role": "Retired Soldier, Restaurant Owner",
+      "team": "The Waterfront Crew (Team 1)",
+      "critical": false,
+      "conspirator": false,
+      "npc_priority": 3
+    },
+    {
+      "id": "maxie_the_mouth",
+      "file": "19_maxie_the_mouth.md",
+      "name": "Maxie \"The Mouth\" Montagna",
+      "role": "Bookie and Numbers Runner",
+      "team": "The Velvet Curtain (Team 2)",
+      "critical": false,
+      "conspirator": false,
+      "npc_priority": 1,
+      "always_npc": true,
+      "npc_status": "Missing"
+    },
+    {
+      "id": "contessa_valentina",
+      "file": "20_contessa_valentina.md",
+      "name": "Contessa Valentina Visconti",
+      "role": "Visiting Italian Aristocrat (Actually an Undercover Journalist)",
+      "team": "The Waterfront Crew (Team 1)",
+      "critical": false,
+      "conspirator": false,
+      "npc_priority": 4
+    },
+    {
+      "id": "nico_the_count",
+      "file": "21_nico_the_count.md",
+      "name": "Nico \"The Count\" Castellano",
+      "role": "Art Dealer and Money Launderer",
+      "team": "The Inner Circle (Team 3)",
+      "critical": false,
+      "conspirator": false,
+      "npc_priority": 10
+    },
+    {
+      "id": "dominic_the_don",
+      "file": "22_dominic_the_don.md",
+      "name": "Dominic \"The Don\" DiMaggio",
+      "role": "Boss of the DiMaggio Crime Family",
+      "team": "The Waterfront Crew (Team 1)",
+      "critical": false,
+      "conspirator": false,
+      "npc_priority": 2
+    },
+    {
+      "id": "serafina_dimaggio",
+      "file": "23_serafina_dimaggio.md",
+      "name": "Serafina DiMaggio",
+      "role": "Wife of Dominic DiMaggio",
+      "team": "The Waterfront Crew (Team 1)",
+      "critical": false,
+      "conspirator": false,
+      "npc_priority": 2
+    }
+  ],
+  "teams": {
+    "The Waterfront Crew (Team 1)": {
+      "short_name": "Waterfront Crew",
+      "number": 1
+    },
+    "The Velvet Curtain (Team 2)": {
+      "short_name": "Velvet Curtain",
+      "number": 2
+    },
+    "The Inner Circle (Team 3)": {
+      "short_name": "Inner Circle",
+      "number": 3
+    }
+  }
+}

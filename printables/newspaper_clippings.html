@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Newspaper Clippings - Atmosphere Props</title>
+<style>
+  @page { margin: 0; }
+  body {
+    font-family: sans-serif;
+    background: #fff;
+    margin: 0;
+    padding: 20px;
+    color: #1a1a1a;
+  }
+  .print-instructions {
+    background: #f5f5f5;
+    border: 1px solid #ccc;
+    padding: 12px 16px;
+    margin-bottom: 24px;
+    font-size: 13px;
+    color: #555;
+  }
+  @media print {
+    .print-instructions { display: none; }
+  }
+
+  .clippings-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 7in;
+    margin: 0 auto;
+  }
+
+  .clipping {
+    border: 1px dashed #aaa;
+    padding: 16px 20px;
+    position: relative;
+  }
+
+  .newspaper-name {
+    font-family: 'Old English Text MT', 'Times New Roman', serif;
+    font-size: 14px;
+    text-align: center;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #222;
+    padding-bottom: 4px;
+    margin-bottom: 8px;
+  }
+  .edition-line {
+    font-family: 'Times New Roman', serif;
+    font-size: 8px;
+    text-align: center;
+    color: #666;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .headline {
+    font-family: 'Times New Roman', serif;
+    font-size: 22px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 6px;
+  }
+  .subhead {
+    font-family: 'Times New Roman', serif;
+    font-size: 12px;
+    font-style: italic;
+    color: #444;
+    margin-bottom: 10px;
+  }
+  .article-text {
+    font-family: 'Times New Roman', serif;
+    font-size: 10px;
+    line-height: 1.5;
+    column-count: 2;
+    column-gap: 16px;
+    text-align: justify;
+  }
+
+</style>
+</head>
+<body>
+  <div class="print-instructions">
+    <strong>NEWSPAPER CLIPPINGS</strong> - Cut out along dashed borders. Tea-stain and crumple slightly for aging.
+    Scatter on and around the desk as atmosphere props. These are flavor - not critical clues.
+  </div>
+
+  <div class="clippings-container">
+
+    <!-- Clipping 1: Waterfront operations -->
+    <div class="clipping">
+      <div class="newspaper-name">The New York Daily Herald</div>
+      <div class="edition-line">
+        <span>Vol. XLVII, No. 892</span>
+        <span>Wednesday, February 28, 1951</span>
+        <span>Five Cents</span>
+      </div>
+      <div class="headline">Waterfront Commission Probes Dock Irregularities</div>
+      <div class="subhead">Federal investigators widen inquiry into missing cargo shipments at Pier 47</div>
+      <div class="article-text">
+        Federal investigators have expanded their inquiry into alleged irregularities at the Brooklyn waterfront, sources close to the investigation confirmed yesterday. The probe, which began last autumn following complaints from shipping companies about missing cargo manifests, now encompasses operations at Piers 41 through 49.
+        Longshoremen's union officials declined to comment on the investigation, though union boss Francis Ferraro issued a brief statement calling the probe "a fishing expedition by bureaucrats who don't understand how the docks work." Harbor police have increased patrols along the affected piers.
+        Industry observers note that waterfront operations have been unusually profitable in recent quarters despite a general slowdown in commercial shipping. "The numbers don't add up," said one port authority official who requested anonymity. "Someone is moving cargo off the books."
+      </div>
+    </div>
+
+    <!-- Clipping 2: Labor disputes -->
+    <div class="clipping">
+      <div class="newspaper-name">The Brooklyn Eagle</div>
+      <div class="edition-line">
+        <span>Vol. CXI, No. 64</span>
+        <span>Monday, March 10, 1951</span>
+        <span>Five Cents</span>
+      </div>
+      <div class="headline">Labor Board Mediates Construction Dispute</div>
+      <div class="subhead">Building trades allege strong-arm tactics in contract negotiations</div>
+      <div class="article-text">
+        The National Labor Relations Board has agreed to mediate an escalating dispute between construction firms and an unnamed group allegedly controlling building contracts in lower Manhattan. Workers on three separate job sites walked off the job last week, claiming intimidation by men described as "not regular union people."
+        One foreman, speaking on condition of anonymity, said payments were being demanded that far exceeded normal union dues. "They take a cut of everything," he said. "Materials, labor, even the coffee money. And if you don't pay, things happen to your equipment."
+        Police have increased patrols near construction sites along the waterfront corridor. No arrests have been made.
+      </div>
+    </div>
+
+    <!-- Clipping 3: Society / Nightlife -->
+    <div class="clipping">
+      <div class="newspaper-name">The New York Daily Herald</div>
+      <div class="edition-line">
+        <span>Vol. XLVII, No. 901</span>
+        <span>Saturday, March 8, 1951</span>
+        <span>Five Cents</span>
+      </div>
+      <div class="headline">Velvet Curtain Supper Club Marks Five Years</div>
+      <div class="subhead">Manhattan's most exclusive nightspot celebrates anniversary with star-studded gala</div>
+      <div class="article-text">
+        The Velvet Curtain, the invitation-only supper club that has become a favorite haunt of Manhattan's elite, celebrated its fifth anniversary last evening with a lavish gala attended by socialites, politicians, and entertainment figures.
+        Club owner Vincent Mangano, rarely seen in public, was conspicuously absent from the festivities. His nephew, Vincent Jr., served as host for the evening, telling guests his uncle "sends his regards but had pressing business." The club's resident chanteuse, Sofia Santini, performed a two-hour set to rapturous applause.
+        The Velvet Curtain, located above a nondescript door on West 48th Street, has long been rumored to serve as a meeting place for figures connected to organized crime, though management has vigorously denied such characterizations. "We are simply a place where gentlemen of means enjoy fine dining and entertainment," a club spokesman said.
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
